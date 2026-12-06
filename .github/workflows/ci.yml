@@ -20,6 +20,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
+        env:
+          # The self-hosted Windows runners are not admin and cannot write C:\Program Files\dotnet.
+          DOTNET_INSTALL_DIR: ${{ runner.os == 'Windows' && format('{0}\dotnet', runner.tool_cache) || '' }}
         with:
           dotnet-version: '8.0.x'
       - uses: actions/setup-python@v5
