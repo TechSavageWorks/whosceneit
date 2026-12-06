@@ -5,6 +5,10 @@
 README reorganized for end users: preview download, requirements, numbered setup, reporting, and prominent cleanup safeguards; full operational reference retained. Documentation-only change reviewed against main `2d0e52b21dbca093f7d1e4478d08e249c585854f`, published v1.5.2 assets, and the unchanged update feed. Application version, settings/data paths, source behavior, and release assets are unchanged. Markdown anchors, relative links, and release/workflow routing were checked; no live Emby or destructive media tests were performed for this documentation edit.
 
 
+## README showcase layout — 2026-12-06
+
+Documentation-only: the README moved to the shared showcase layout (text header because the plugin has no icon, preview badge linked to the releases index since every release is a prerelease, feature tiles, 2x2 screenshots with the rest in a collapsible, a Download table of the real asset names, the detailed guide split into one collapsible per topic, a What | Where table and a Troubleshooting section). `docs/REPOSITORY_STANDARDS.md` was replaced with the new shared copy. No guide text was removed. No version bump, tag or release.
+
 ## Version 1.5.3 repository-move bridge (unpublished)
 
 - Source: branch claude/org-move-bridge (draft pull request). Version 1.5.3; assembly/file 1.5.3.0; dashboard controller whosceneit-1.5.3.js with older aliases retained. Test-only fixture 1.5.4.
