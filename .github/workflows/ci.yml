@@ -20,11 +20,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
+        env:
+          # The self-hosted Windows runners are not admin and cannot write C:\Program Files\dotnet.
+          DOTNET_INSTALL_DIR: ${{ runner.os == 'Windows' && format('{0}\dotnet', runner.tool_cache) || '' }}
         with:
           dotnet-version: '8.0.x'
       - uses: actions/setup-python@v5
+        if: runner.os != 'Windows'
         with:
           python-version: '3.12'
+      - name: Set up Python (Windows, no installer or admin rights needed)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: .\scripts\install-python.ps1 -Version 3.12.10 -Sha256 0eb85c2dfccccf1b17352de4c397f69194035b7d37149eacc16f1147d93de3b8
       - name: Enforce repository layout
         run: python scripts/check_layout.py
       - name: Build and run SDK, filesystem, update, and real timer checks
