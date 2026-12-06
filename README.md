@@ -1,72 +1,100 @@
 <h1 align="center">Who Scene It</h1>
-<p align="center"><strong>See who watched what. Protect what you want to keep.</strong></p>
+
+<p align="center"><b>See who watched what. Protect what you want to keep.</b></p>
 
 <p align="center">
-  <a href="https://github.com/TechSavage1989/whosceneit/releases">Download</a> ·
-  <a href="#getting-started">Get started</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#before-you-delete-anything">Cleanup safety</a> ·
-  <a href="#development">Development</a>
+  <a href="https://github.com/TechSavageWorks/whosceneit/releases"><img src="https://img.shields.io/github/v/release/TechSavageWorks/whosceneit?include_prereleases&label=preview&color=1765c5" alt="Latest preview release"></a>
+  <img src="https://img.shields.io/badge/Emby%20Server-4.8%2B-0b1f43" alt="Emby Server 4.8 or newer">
+  <img src="https://img.shields.io/badge/target-netstandard2.0-0b1f43" alt="netstandard2.0">
+  <img src="https://img.shields.io/badge/install-one%20DLL-ff8b17" alt="One DLL to install">
 </p>
 
 <p align="center">
-  <img src="docs/images/hero.png" alt="Who Scene It main window" width="900">
+  <a href="#download">Download</a> · <a href="#getting-started">Get started</a> · <a href="#features">Features</a> · <a href="#screenshots">Screenshots</a> · <a href="#updates-and-settings">Updates</a> · <a href="#development">Development</a>
 </p>
 
-An administrator-only **Emby Server plugin** for exploring movie and TV viewing progress, protecting titles, and reviewing optional media cleanup—all from your Emby dashboard.
-
-> **Preview release:** use the newest published preview's `WhoSceneIt.dll` asset. This is not a Windows EXE or a Jellyfin plugin. Read the release notes and [validation limits](docs/VALIDATION.md) before installing on a live library.
+<p align="center">
+  <img src="docs/images/hero.png" width="900" alt="Who Scene It dashboard page showing viewing progress by user with a fictional sample library">
+</p>
 
 ## Features
 
-| Explore | Protect | Clean up—with control |
-| --- | --- | --- |
-| Browse viewing progress by user or search a title's viewers. | Mark movies, shows, or episodes **Never delete**. | Review individual or bulk deletion with exact paths and progress. |
-| Filter watched, partial, not-started, and watched-with-resume states. | Show protection includes current and future episodes. | Save review rules, or explicitly authorize automatic cleanup. |
-| Drill into episodes and export matching results to CSV. | Keep protection and saved rules across plugin updates. | Optionally synchronize matching Sonarr/Radarr records. |
+An administrator-only **Emby Server plugin** for exploring movie and TV viewing progress, protecting titles, and reviewing optional media cleanup, all from your Emby dashboard.
+
+> **Preview release:** use the newest published preview's `WhoSceneIt.dll` asset. This is not a Windows EXE or a Jellyfin plugin. Read the release notes and [validation limits](docs/VALIDATION.md) before installing on a live library.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><h3>👀 Explore</h3>Browse viewing progress by user, or search a title to see who watched it.</td>
+    <td width="33%" valign="top"><h3>🔎 Filter and export</h3>Watched, partial, not started and watched-with-resume states, episode drill-down and CSV export.</td>
+    <td width="33%" valign="top"><h3>🛡️ Never delete</h3>Protect movies, shows or episodes; show protection covers current and future episodes.</td>
+  </tr>
+  <tr>
+    <td valign="top"><h3>🧹 Clean up with control</h3>Review individual or bulk deletion with exact paths, a confirmation box and live progress.</td>
+    <td valign="top"><h3>⏱️ Saved cleanup rules</h3>Rules that prompt for review, or explicitly authorized automatic cleanup on a schedule.</td>
+    <td valign="top"><h3>🔗 Sonarr and Radarr</h3>Optionally unmonitor and remove the matching Sonarr/Radarr records when media is deleted.</td>
+  </tr>
+</table>
+
+### Explore
+
+- **By user or by title:** browse one user's viewing progress, or find every viewer of a title.
+- **Watch-state filters:** watched, partially watched, not started, and watched with resume.
+- **Episode drill-down and CSV:** open a show's episodes for one user, and export matching results to CSV.
+
+### Protect and clean up
+
+- **Never delete:** mark movies, shows, or episodes; show protection includes current and future episodes.
+- **Reviewed deletion:** individual or bulk deletion with exact paths, a fresh preview, a confirmation checkbox and per-item progress.
+- **Saved cleanup rules:** review prompts by default; automatic cleanup only when you explicitly authorize it.
+- **Kept across updates:** protection and saved rules survive plugin updates.
+- **Sonarr/Radarr synchronization:** optional, off until configured.
 
 ## Screenshots
 
 Captured from the plugin's dashboard page with a fictional sample library and users.
 
-### Explore viewing progress
-
 <table>
   <tr>
-    <td><strong>Viewers of a single title</strong><br><img src="docs/images/title-viewers.png" alt="Viewers of a single title" width="440"></td>
-    <td><strong>Episode drill-down with saved progress</strong><br><img src="docs/images/episodes.png" alt="Episode drill-down with saved progress" width="440"></td>
+    <td width="50%" align="center"><b>Viewers of a single title</b><br><img src="docs/images/title-viewers.png" alt="Viewers of a single title"></td>
+    <td width="50%" align="center"><b>Episode drill-down with saved progress</b><br><img src="docs/images/episodes.png" alt="Episode drill-down with saved progress"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Deletion review with exact paths and Radarr actions</b><br><img src="docs/images/deletion-review.png" alt="Deletion review with exact paths and Radarr actions"></td>
+    <td align="center"><b>Saved cleanup rules</b><br><img src="docs/images/cleanup-rules.png" alt="Saved cleanup rules"></td>
   </tr>
 </table>
 
-### Protect and clean up
+<details>
+<summary><b>More screenshots</b></summary>
 
 <table>
   <tr>
-    <td><strong>Deletion review with exact paths and Radarr actions</strong><br><img src="docs/images/deletion-review.png" alt="Deletion review with exact paths and Radarr actions" width="440"></td>
-    <td><strong>Finished deletion with per-item Emby and Radarr results</strong><br><img src="docs/images/deletion-progress.png" alt="Finished deletion with per-item Emby and Radarr results" width="440"></td>
-  </tr>
-  <tr>
-    <td><strong>Saved cleanup rules</strong><br><img src="docs/images/cleanup-rules.png" alt="Saved cleanup rules" width="440"></td>
-    <td><strong>Cleanup rule editor with schedule and triggers</strong><br><img src="docs/images/cleanup-rule-editor.png" alt="Cleanup rule editor with schedule and triggers" width="440"></td>
+    <td width="50%" align="center"><b>Finished deletion with per-item Emby and Radarr results</b><br><img src="docs/images/deletion-progress.png" alt="Finished deletion with per-item Emby and Radarr results"></td>
+    <td width="50%" align="center"><b>Cleanup rule editor with schedule and triggers</b><br><img src="docs/images/cleanup-rule-editor.png" alt="Cleanup rule editor with schedule and triggers"></td>
   </tr>
 </table>
-
-### Sonarr and Radarr synchronization
 
 **Sonarr and Radarr connections with path mapping**
 
-<img src="docs/images/arr-sync.png" alt="Sonarr and Radarr connections with path mapping" width="900">
-
-### Updates
-
-**Plugin update check with release notes**
-
-<img src="docs/images/plugin-updates.png" alt="Plugin update check with release notes" width="900">
+<img src="docs/images/arr-sync.png" width="900" alt="Sonarr and Radarr connections with path mapping">
+</details>
 
 ## Download
 
-Open [Releases](https://github.com/TechSavage1989/whosceneit/releases) and choose the newest published preview. Download `WhoSceneIt.dll` from **Assets**; the Source ZIP is for developers.
+Only **preview releases** are published so far; there is no stable release yet.
+
+<p>
+  <a href="https://github.com/TechSavageWorks/whosceneit/releases"><b>⬇️ Get the newest preview</b></a> · <a href="https://github.com/TechSavageWorks/whosceneit/releases">All releases</a>
+</p>
+
+| File | What it is |
+| --- | --- |
+| `WhoSceneIt.dll` | The plugin. **This is the only file you install.** |
+| `WhoSceneIt-v<version>-Preview.zip` | The DLL with the README, changelog, validation notes, build metadata and source. |
+| `WhoSceneIt-v<version>-Source.zip` | Source code, for developers. |
+| `SHA256SUMS.txt` | SHA-256 hashes of the release files. |
+| `update-manifest.json`, `build-metadata.json` | The update manifest and build details the plugin's updater uses. |
 
 ## Requirements
 
@@ -76,7 +104,7 @@ Open [Releases](https://github.com/TechSavage1989/whosceneit/releases) and choos
 
 ## Getting started
 
-1. Open [Releases](https://github.com/TechSavage1989/whosceneit/releases), read the newest preview's notes, and download **`WhoSceneIt.dll`** from **Assets**.
+1. Open [Releases](https://github.com/TechSavageWorks/whosceneit/releases), read the newest preview's notes, and download **`WhoSceneIt.dll`** from **Assets**.
 2. **Stop Emby Server.** Find its **Server Data Folder** in the Emby dashboard, then open the `plugins` directory directly beneath it.
 3. Copy the DLL into that directory. Install **only the plugin DLL**, not the source package or Emby SDK/dependency DLLs. Preserve an existing customized filename.
 4. Start Emby and sign in to its web interface as an administrator.
@@ -89,30 +117,28 @@ Open [Releases](https://github.com/TechSavage1989/whosceneit/releases) and choos
 
 ## How to use
 
-1. Choose **By user** and select an Emby user, or choose **By title** to find a title's viewers.
-2. Start with **All watch states**, then narrow the view by title, media type, or watch state.
-3. Use **View episodes** for show-level detail; refresh the report for the latest saved Emby data.
-4. Export matching results to CSV, or mark a title **Never delete** without enabling deletion.
+- **Pick a view:** choose **By user** and select an Emby user, or choose **By title** to find a title's viewers.
+- **Narrow it down:** start with **All watch states**, then filter by title, media type, or watch state.
+- **Episodes:** use **View episodes** for show-level detail; refresh the report for the latest saved Emby data.
+- **Export or protect:** export matching results to CSV, or mark a title **Never delete** without enabling deletion.
 
 Reports read saved Emby state; they do not change watch flags. Manual watched marks count as watched, and saved progress is not proof that every scene was viewed or that a rewatch occurred. Missing dates/durations remain unknown.
 
-### Before you delete anything
+## Before you delete anything
 
 > **Deletion is permanent and affects every user.** It can remove media files and related folder contents. There is no media undo: plugin rollback restores the DLL, not deleted media. Keep independent backups and review every path and service action.
 
 - **Never delete** applies to this plugin's deletion modes, not Emby's own controls or other apps.
-- Ordinary deletion protects unfinished media and saved progress. **Allow deletion of partially watched and unwatched media** is a separate, off-by-default manual option that can include other users' saved progress.
-- Manual deletion needs a fresh preview and confirmation checkbox. Preview failure means deletion has not started; an uncertain execution response is not permission to repeat it.
-- New cleanup rules are **disabled by default** and default to review prompts. Automatic cleanup requires explicit authorization; previously enabled saved rules remain enabled after updates. Schedules can run while the dashboard is closed.
-- Sonarr/Radarr synchronization is optional and off until configured. Emby and external changes are **not one atomic transaction**; review partial failures before retrying. Empty Sonarr-series removal is separately off by default.
-- Live Emby/Sonarr/Radarr deletion and native event delivery remain unverified in this preview. Read the detailed guide below before enabling cleanup.
+- **Unfinished media is protected:** ordinary deletion protects unfinished media and saved progress. **Allow deletion of partially watched and unwatched media** is a separate, off-by-default manual option that can include other users' saved progress.
+- **Fresh preview every time:** manual deletion needs a fresh preview and confirmation checkbox. Preview failure means deletion has not started; an uncertain execution response is not permission to repeat it.
+- **Rules start off:** new cleanup rules are **disabled by default** and default to review prompts. Automatic cleanup requires explicit authorization; previously enabled saved rules remain enabled after updates. Schedules can run while the dashboard is closed.
+- **Not atomic:** Sonarr/Radarr synchronization is optional and off until configured. Emby and external changes are **not one atomic transaction**; review partial failures before retrying. Empty Sonarr-series removal is separately off by default.
+- **Still a preview:** live Emby/Sonarr/Radarr deletion and native event delivery remain unverified in this preview. Read the detailed guide below before enabling cleanup.
 
 ## Detailed user guide
 
 <details>
-<summary><strong>Open reporting, protection, cleanup, synchronization, update, and rollback reference</strong></summary>
-
-## Understand the results
+<summary><b>Understand the results</b></summary>
 
 Emby's saved Played flag identifies a watched title. Manual marks and imported watch state are included, so this is not a forensic playback log. A saved play count of zero remains zero, and a missing date remains "Not recorded". Repeated plays are a count, not a list of historical viewing events.
 
@@ -121,22 +147,28 @@ The user report includes titles currently visible to the selected user. It reads
 All watch states is the default and includes unplayed media. Watched and partially watched limits the list to completion flags or positive saved positions. Fully watched uses Emby's Played flag; Partially watched selects unfinished items with a saved position. Watched with resume includes possible rewatches and manual watched marks with a saved position, without claiming a second viewing occurred. Unwatched (not started) includes items with neither a completion flag nor a positive saved position. Progress is the saved position relative to the current runtime, not a record of every scene viewed. Unknown durations stay unknown; a position at the end does not create a completion flag. Refresh report reads the latest saved data.
 
 A show appears when its episode states match the filter. Fully watched shows require every currently available episode to be marked watched; Partially watched also includes a show with some completed episodes and others unfinished. Counts use the full inventory, independently of the chosen filter. Choose View episodes beside a show or viewer to inspect that user's episodes, then Back to TV shows to clear the scope. The viewer report counts available episode files, including specials, rather than claiming that a user finished every episode ever released. Duplicate physical versions can affect these counts. Removed files and deleted users cannot be recovered from current user data. Dates are shown in your browser's time zone; CSV dates use UTC.
+</details>
 
-## Never delete
+<details>
+<summary><b>Never delete</b></summary>
 
 Use Never delete beside a report row, Never delete this title in By title, or Never delete selected for selected rows. Unwatched media is included by default; choose Unwatched (not started) to see only titles with no completion flag or saved progress. Select movies, shows, or scoped episodes individually or by page. Protection never requires the unfinished-deletion option. A protected show also protects its current and future episode files. Protection applies to every deletion mode in this plugin, including the unfinished/unwatched option, bulk deletion, and cleanup rules. It does not depend on who watched the media.
 
 Open Never delete and automatic cleanup to manage protected titles. An episode protected by its show cannot remove that inherited protection; remove the show's protection explicitly from the protected list first. Exact paths also preserve protection when a file is reindexed under another library ID. These marks are plugin state; Emby's own controls and other applications retain their own deletion behavior. Back up Emby's DataPath/WhoSceneIt/retention.json and retention.json.bak with the server configuration. Unreadable or unsavable protection state blocks plugin deletion.
+</details>
 
-## Saved cleanup rules
+<details>
+<summary><b>Saved cleanup rules</b></summary>
 
 The Saved cleanup rules section is visible above the collapsed protection/editor panel. It lists every saved rule, including disabled rules and rules owned by other administrators. Each row shows its status and action, owner, watch-history user, media scope, completion criteria, waiting period, batch limit, schedule, event triggers, and next/last evaluation. Schedule times are UTC; evaluation dates use the browser time zone.
 
 Create rule opens the editor. Edit rule loads that exact saved rule; Evaluate now creates a fresh review prompt. Only the owner can edit/evaluate a rule. Refresh rules reads the current server state and does not save, remove, enable, or reset rules or overwrite unsaved editor input. If refresh fails, the last displayed rules stay visible with an error and actions remain blocked until a successful refresh.
 
 Updates replace the plugin DLL and leave retention.json and its atomic backup intact. Existing IDs, revisions, owners, criteria, schedules, triggers, and enabled/disabled states are retained; updates do not require rules to be recreated or reauthorized. Explicit edits to enabled automatic rules still require fresh checkbox authorization. A restart status now reflects saved rules instead of claiming cleanup is disabled. If state is damaged or incompatible, or the primary is missing while its backup exists, cleanup stops and retains the available files for review instead of creating empty defaults or activating an obsolete backup.
+</details>
 
-## Cleanup rules
+<details>
+<summary><b>Cleanup rules</b></summary>
 
 Open Never delete and automatic cleanup. Select a watch-history user, media scope, and completed state: fully watched without resume, fully watched with resume only, or both. Movies and individual episodes can be cleaned separately, or choose episodes of fully watched shows. Full-show scope requires every currently available episode to have that user's saved Played flag. Newly available unwatched episodes block that show's cleanup. Rules never clear progress or infer completion from a position/count/date.
 
@@ -147,8 +179,10 @@ Rules are disabled by default and default to Prompt for review and confirmation.
 Evaluate now always creates a review prompt, including for an automatic rule. Review media prepares a new exact-path/service preview; check the permanent-deletion box to execute it. Scheduled/triggered review rules only queue prompts. To enable unattended cleanup, choose Delete automatically, enable the rule, check its authorization box, and save. Changes require fresh authorization. Rules are owned by the signed-in administrator, whose native permissions are rechecked at execution. Save an edited/disabled rule or remove it to stop remaining queued items; an already executing item can finish.
 
 The same playback, visibility, permissions, path/fingerprint, root/shared-folder, and Sonarr/Radarr checks apply. Never delete always takes priority. Cleanup history shows results, and View progress / stop opens the active operation. Completed detail tokens remain available for ten minutes; durable summaries remain after that. Attempt records are persisted before mutations. Interrupted or uncertain attempts are not replayed after a restart and remain on automation hold. Inspect the item and configured service, then use a fresh manual preview or explicitly release the reviewed hold with its checkbox before allowing future automatic attempts. A plugin rollback does not recover deleted media.
+</details>
 
-## Delete watched media
+<details>
+<summary><b>Delete watched media</b></summary>
 
 In By user, choose a user and use a title's Delete button, or select rows and choose Delete selected media. The header checkbox selects all unprotected titles on the current page for protection, regardless of watch status. Delete selected media reviews only selected rows that contain eligible completed media unless the unfinished-deletion option is enabled. Selections carry across pages and clear when the user, report view, or filter changes. Each batch supports up to 500 media items after TV shows expand to their watched episodes. Partially watched and watched-with-resume items can be selected for protection. Their deletion remains disabled by default, and saved progress for any current user blocks ordinary deletion, including progress appearing after preview. To include them, enable Allow deletion of partially watched and unwatched media. This is off on a freshly loaded page and applies only to previews prepared with that option. Enabling it changes Watched and partially watched to All watch states when that filter is selected; other chosen filters stay selected. Use All watch states or Unwatched (not started) to find unwatched media. Changing this option clears the selection.
 
@@ -161,8 +195,10 @@ Review every listed path and any Sonarr/Radarr action. Deletion removes media fr
 Review the watch-state scope, paths, and service actions, check the permanent-deletion confirmation box, and choose the delete button. No typing is required. Every new or retried preview starts with confirmation unchecked. Only the frozen preview can run; newly watched episodes are not added after confirmation. Previews expire after ten minutes. The server freezes the watch-state option with the preview and uses it during every recheck. Ordinary previews continue to protect unfinished media and saved progress. Opted-in previews allow those watch states without changing them. Emby's administrator/content-deletion permissions, selected-user visibility, active/paused sessions, exact paths, and file fingerprints still apply to both modes. Local movies and episodes must qualify; channels, virtual media, and non-file sources are excluded. The selected administrator must already have Emby's content-deletion permission for the item.
 
 After confirmation, a progress bar shows processed/total counts, the current item, and deleted, queued, blocked/skipped, and failed results. A lost response is treated as an unknown status; the plugin checks the existing operation and does not resubmit deletion. Close progress view only closes the dialog; View deletion progress reopens the current operation while you remain on this page. Stop after current item preserves the remaining items. Confirmed operations continue inside Emby if you leave the page, and are not replayed automatically after a server restart. Partial deletion can occur if Emby or the filesystem fails; refresh the library and review the result before retrying. Plugin rollback restores only the plugin DLL and cannot recover deleted media. Plugin installation/restart is blocked while deletion is running.
+</details>
 
-## Sonarr and Radarr synchronization
+<details>
+<summary><b>Sonarr and Radarr synchronization</b></summary>
 
 Synchronization is disabled by default until configured. Expand Sonarr and Radarr synchronization on the plugin page.
 
@@ -179,8 +215,27 @@ For an enabled service, the preview requires exactly one matching file path and 
 After confirmation, the plugin verifies the remote target and unmonitors it, reads the monitoring state back, and rechecks Emby's native deletion guards. Emby performs the actual media deletion. The plugin then removes the matched Sonarr episode-file record or Radarr movie entry and verifies the record is absent. Sonarr retains its series and episode listings with the affected episodes unmonitored by default. The separate Remove the Sonarr show entry option removes a matched series entry only after both Sonarr and native Emby have no episode files. It checks again immediately before one series DELETE with deleteFiles=false and verifies absence afterward. The option defaults off and appears in the frozen preview; changing it invalidates older previews. If files remain or native emptiness cannot be established, the show entry stays. Radarr is told not to delete additional files. Its optional import-list exclusion is requested when removing the movie; that setting does not prevent a later manual re-add.
 
 The UI shows Emby and external service results separately. If external cleanup fails after media deletion, the media remains deleted and the result reports a synchronization issue. If preparation/unmonitoring fails first, media deletion does not start for that item, although monitoring may already have changed. There is no cross-application transaction or media rollback. Read-back checks can verify a lost mutation receipt; mutations are not automatically replayed. Review partial failures in the matching service rather than repeating media deletion. Deleting the last series folder can also trigger Sonarr's own root-folder safeguards; those protections are not bypassed.
+</details>
 
-## Updates
+## Updates and settings
+
+The plugin checks at server startup and every five minutes; downloads, installation, and restart remain explicit administrator actions. Choose **Download**, then **Install and restart**. This restarts **Emby Server**, briefly disconnecting clients; active playback, scans, scheduled tasks, reports, and deletion can block the operation.
+
+Updates preserve configuration, protection, and saved cleanup rules. Download hashes verify integrity, not publisher signing; the binaries are unsigned.
+
+<p align="center"><img src="docs/images/plugin-updates.png" width="900" alt="Plugin update check with release notes"></p>
+
+| What | Where |
+| --- | --- |
+| Plugin configuration (including Sonarr/Radarr keys) | Emby's own plugin configuration directory |
+| Protection and saved rules (back these up) | `retention.json` and `retention.json.bak` under Emby's `DataPath/WhoSceneIt` |
+| Update cache, staging, pending-install record | `DataPath/WhoSceneIt` (normally `Server Data Folder/data/WhoSceneIt`) |
+| Single rollback DLL | `rollback/WhoSceneIt.dll` under that directory |
+| Errors | Emby's server log (search for `WhoSceneIt`) |
+| CSV exports | Wherever your browser saves downloads |
+
+<details>
+<summary><b>Update details</b></summary>
 
 The trusted repository is https://github.com/TechSavage1989/whosceneit. The update feed is the repository's main/update-manifest.json file. Release assets are published and verified before this feed advances to the new version.
 
@@ -195,28 +250,35 @@ Choose Download, then Install and restart. The warning refers to Emby Server, so
 Downloads are a single DLL from the named repository. The plugin verifies allowed HTTPS hosts, size, SHA-256, the PE DLL header, assembly identity, and version. SHA-256 matching is integrity checking, not publisher signing. The binaries are unsigned.
 
 Emby must load the new assembly on restart. When the plugin loads, it verifies the pending installation's version and digest. Cleanup waits until an administrator opens a visible dashboard page and the report API responds. The browser polls for reconnection and displays the loaded version. If the new plugin cannot load at all, its own code cannot automatically recover; use the rollback procedure below. Native restart/reconnection and recovery from an unloadable DLL remain unverified in this preview.
+</details>
 
-## Data and rollback
+<details>
+<summary><b>Data and rollback</b></summary>
 
 Plugin configuration stays in Emby's own plugin configuration directory. Update cache, staging, the pending-install record, and the single rollback DLL are under the directory WhoSceneIt inside Emby's DataPath. This is normally Server Data Folder/data/WhoSceneIt. The backup is rollback/WhoSceneIt.dll below that directory. Emby logs contain ordinary server/plugin errors; CSV exports go to the location chosen by your browser.
 
 To roll back, stop Emby Server, copy the rollback DLL over the installed plugin DLL, remove the plugin-owned pending-install.json record, and start Emby again. Keep the installed DLL's actual filename if you customized it. Do not remove Emby configuration, library files, or user data. The updater preserves configuration and never marks a title watched or unwatched.
-
 </details>
 
-## Updates and settings
+## Troubleshooting
 
-The plugin checks at server startup and every five minutes; downloads, installation, and restart remain explicit administrator actions. Choose **Download**, then **Install and restart**. This restarts **Emby Server**, briefly disconnecting clients; active playback, scans, scheduled tasks, reports, and deletion can block the operation.
-
-Updates preserve configuration, protection, and saved cleanup rules. Back up `retention.json` and `retention.json.bak` under Emby's `DataPath/WhoSceneIt` with your server configuration. Download hashes verify integrity, not publisher signing; the binaries are unsigned. See the detailed update and rollback guidance below for locked or unloadable DLLs.
+- **Plugin page missing after install or update:** reload with **Ctrl+F5**, refresh the browser and check Emby's server log for `WhoSceneIt`.
+- **Install reports an empty "path" (1.0.0/1.1.0):** replace the DLL manually once, with Emby stopped; 1.1.1 and later contain the fix.
+- **Update stops because the DLL is locked:** install the verified release manually with Emby stopped.
+- **New plugin version will not load:** follow **Data and rollback** above to put the rollback DLL back.
+- **Deletion preview failed:** no deletion has started; use **Retry preview**, which only prepares another review.
 
 ## Development
-
-<details>
-<summary><strong>Source, build requirements, and validation</strong></summary>
 
 Read [AGENTS.md](AGENTS.md) and [DEVELOPMENT_HANDOFF.md](DEVELOPMENT_HANDOFF.md) before changing the project. See [docs/CHANGELOG.md](docs/CHANGELOG.md) for changes and [docs/VALIDATION.md](docs/VALIDATION.md) for exact checks and limitations.
 
 Source lives in `src/WhoSceneIt`, tests in `tests`, and build/package/release scripts in `scripts`. No Emby server, credentials, or media files are included. Development requires .NET SDK 8 or newer; end users install only the DLL.
 
-</details>
+```sh
+dotnet build src/WhoSceneIt/WhoSceneIt.csproj -c Release
+python scripts/test.py --real-timer
+npm ci
+npx playwright install chromium
+npm run test:ui -- --real-timers
+python scripts/package.py
+```
