@@ -54,30 +54,57 @@ An administrator-only **Emby Server plugin** for exploring movie and TV viewing 
 
 Captured from the plugin's dashboard page with a fictional sample library and users.
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Viewers of a single title</b><br><img src="docs/images/title-viewers.png" alt="Viewers of a single title"></td>
-    <td width="50%" align="center"><b>Episode drill-down with saved progress</b><br><img src="docs/images/episodes.png" alt="Episode drill-down with saved progress"></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Deletion review with exact paths and Radarr actions</b><br><img src="docs/images/deletion-review.png" alt="Deletion review with exact paths and Radarr actions"></td>
-    <td align="center"><b>Saved cleanup rules</b><br><img src="docs/images/cleanup-rules.png" alt="Saved cleanup rules"></td>
-  </tr>
-</table>
+<details>
+<summary>Viewers of a single title</summary>
+
+<img src="docs/images/title-viewers.png" alt="Viewers of a single title">
+
+</details>
+
+<details>
+<summary>Episode drill-down with saved progress</summary>
+
+<img src="docs/images/episodes.png" alt="Episode drill-down with saved progress">
+
+</details>
+
+<details>
+<summary>Deletion review with exact paths and Radarr actions</summary>
+
+<img src="docs/images/deletion-review.png" alt="Deletion review with exact paths and Radarr actions">
+
+</details>
+
+<details>
+<summary>Saved cleanup rules</summary>
+
+<img src="docs/images/cleanup-rules.png" alt="Saved cleanup rules">
+
+</details>
 
 <details>
 <summary><b>More screenshots</b></summary>
 
-<table>
-  <tr>
-    <td width="50%" align="center"><b>Finished deletion with per-item Emby and Radarr results</b><br><img src="docs/images/deletion-progress.png" alt="Finished deletion with per-item Emby and Radarr results"></td>
-    <td width="50%" align="center"><b>Cleanup rule editor with schedule and triggers</b><br><img src="docs/images/cleanup-rule-editor.png" alt="Cleanup rule editor with schedule and triggers"></td>
-  </tr>
-</table>
+<details>
+<summary>Finished deletion with per-item Emby and Radarr results</summary>
 
-**Sonarr and Radarr connections with path mapping**
+<img src="docs/images/deletion-progress.png" alt="Finished deletion with per-item Emby and Radarr results">
 
-<img src="docs/images/arr-sync.png" width="900" alt="Sonarr and Radarr connections with path mapping">
+</details>
+
+<details>
+<summary>Cleanup rule editor with schedule and triggers</summary>
+
+<img src="docs/images/cleanup-rule-editor.png" alt="Cleanup rule editor with schedule and triggers">
+
+</details>
+
+<details>
+<summary>Sonarr and Radarr connections with path mapping</summary>
+
+<img src="docs/images/arr-sync.png" alt="Sonarr and Radarr connections with path mapping">
+
+</details>
 </details>
 
 ## Download
